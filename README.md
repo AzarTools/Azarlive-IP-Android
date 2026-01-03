@@ -1,6 +1,6 @@
-# 📱 Azar IP Scanner Mobile
+# 📱 Azar IP Scanner (Android)
 
-**Azar IP Scanner Mobile** est un script Userscript optimisé pour Android. Il permet de visualiser en temps réel l'adresse IP, le fournisseur d'accès (ISP) et la localisation de vos correspondants sur Azar Live.
+**Azar IP Scanner for Android** est un script Userscript optimisé pour Android. Il permet de visualiser en temps réel l'adresse IP, le fournisseur d'accès (ISP) et la localisation de vos correspondants sur Azar Live.
 
 ---
 
@@ -15,7 +15,7 @@ Pour utiliser ce script sur votre smartphone, vous devez impérativement suivre 
 
 ## 🚀 Installation
 
-1.  Copiez l'intégralité du code du script (présent dans ce dépôt).
+1.  Copiez l'intégralité du code du script `main.js`.
 2.  Ouvrez **Kiwi Browser** et rendez-vous sur [https://azarlive.com](https://azarlive.com).
 3.  Appuyez sur les **trois points verticaux (⋮)** en haut à droite du navigateur.
 4.  Faites défiler la liste et appuyez sur **CJS** (Custom JavaScript for Websites 2).
