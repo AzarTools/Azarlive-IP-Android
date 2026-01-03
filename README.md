@@ -9,7 +9,7 @@
 Pour utiliser ce script sur votre smartphone, vous devez impérativement suivre ces étapes :
 
 1.  **Navigateur :** Téléchargez et installez **Kiwi Browser** sur le Play Store (le navigateur Chrome standard ne supporte pas les extensions).
-2.  **Extension :** Ouvrez Kiwi Browser et installez l'extension [Custom JavaScript for Websites 2](https://chrome.google.com/webstore/detail/custom-javascript-for-web/poakhlnoagdbjfceniamakgegjbeoekg) depuis le Chrome Web Store.
+2.  **Extension :** Ouvrez Kiwi Browser et installez l'extension `Custom JavaScript for Websites 2` depuis le Chrome Web Store.
 
 ---
 
